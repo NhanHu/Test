@@ -1,0 +1,132 @@
+{
+ "total": 66.92,
+ "cd0": 53.4,
+ "lines": [
+  {
+   "id": "I1",
+   "text": "You control this story. Every choice I make, you decide in the comments.",
+   "start": 1.15,
+   "end": 4.875,
+   "voice": "leo"
+  },
+  {
+   "id": "H1",
+   "text": "My name is Leo. And yesterday, the sky above my town cracked open.",
+   "start": 5.325,
+   "end": 9.183,
+   "voice": "leo"
+  },
+  {
+   "id": "A1",
+   "text": "It was a normal sunny morning. Kids playing. The fountain splashing.",
+   "start": 9.633,
+   "end": 13.888,
+   "voice": "leo"
+  },
+  {
+   "id": "A2",
+   "text": "Then the sky started humming.",
+   "start": 14.288,
+   "end": 15.554,
+   "voice": "leo"
+  },
+  {
+   "id": "A3",
+   "text": "A ring of light tore open, right above the town square.",
+   "start": 16.004,
+   "end": 18.612,
+   "voice": "leo"
+  },
+  {
+   "id": "A4",
+   "text": "And it came down slowly, until it was floating just above the fountain.",
+   "start": 19.012,
+   "end": 22.571,
+   "voice": "leo"
+  },
+  {
+   "id": "B1",
+   "text": "Everyone ran. Except my best friend, Max.",
+   "start": 23.071,
+   "end": 25.91,
+   "voice": "leo"
+  },
+  {
+   "id": "B2",
+   "text": "He walked right up to it and said, Leo, there's another town in there.",
+   "start": 26.26,
+   "end": 30.42,
+   "voice": "leo"
+  },
+  {
+   "id": "B3",
+   "text": "I told him not to touch it.",
+   "start": 30.82,
+   "end": 32.305,
+   "voice": "leo"
+  },
+  {
+   "id": "B4",
+   "text": "He touched it.",
+   "start": 32.755,
+   "end": 33.553,
+   "voice": "leo"
+  },
+  {
+   "id": "B5",
+   "text": "And in a flash of light, he was gone.",
+   "start": 33.953,
+   "end": 35.823,
+   "voice": "leo"
+  },
+  {
+   "id": "C1",
+   "text": "Then the portal started shrinking. Smaller. And smaller.",
+   "start": 36.373,
+   "end": 39.945,
+   "voice": "leo"
+  },
+  {
+   "id": "C2",
+   "text": "And from inside, I heard Max. Leo, help me. It's not what it looks like in here.",
+   "start": 40.395,
+   "end": 46.627,
+   "voice": "leo"
+  },
+  {
+   "id": "D1",
+   "text": "A police officer grabbed my arm. Get back, kid. It's closing.",
+   "start": 47.127,
+   "end": 51.25,
+   "voice": "leo"
+  },
+  {
+   "id": "Q1",
+   "text": "The portal is closing. I have ten seconds.",
+   "start": 51.8,
+   "end": 54.441,
+   "voice": "leo"
+  },
+  {
+   "id": "Q2",
+   "text": "Do I jump in after Max? Or do I stay and get help?",
+   "start": 54.791,
+   "end": 57.922,
+   "voice": "leo"
+  },
+  {
+   "id": "Q3",
+   "text": "Comment below what I should do. The most liked comment is what I do next.",
+   "start": 58.372,
+   "end": 62.141,
+   "voice": "leo"
+  },
+  {
+   "id": "Q4",
+   "text": "And a hundred likes, for part two.",
+   "start": 62.441,
+   "end": 64.425,
+   "voice": "leo"
+  }
+ ]
+}

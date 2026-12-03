@@ -1,0 +1,139 @@
+{
+ "total": 83.38,
+ "cd0": 70.09,
+ "lines": [
+  {
+   "id": "H1",
+   "text": "Day forty-one of the zombie apocalypse. My name is Ollie, and I'm still human.",
+   "start": 1.35,
+   "end": 5.785,
+   "voice": "leo"
+  },
+  {
+   "id": "B1",
+   "text": "It started at the hospital on the hill. One sick patient. Then the doctors. Then the whole town.",
+   "start": 6.235,
+   "end": 12.282,
+   "voice": "leo"
+  },
+  {
+   "id": "B2",
+   "text": "The survivors built a wall. Cars, fences, anything we could drag across the road.",
+   "start": 12.682,
+   "end": 17.224,
+   "voice": "leo"
+  },
+  {
+   "id": "B3",
+   "text": "For thirty days, it held.",
+   "start": 17.574,
+   "end": 19.35,
+   "voice": "leo"
+  },
+  {
+   "id": "B4",
+   "text": "Then the storm came. Lightning hit the gate, and the wall cracked open.",
+   "start": 19.85,
+   "end": 23.471,
+   "voice": "leo"
+  },
+  {
+   "id": "B5",
+   "text": "They poured in by the hundreds.",
+   "start": 23.821,
+   "end": 25.174,
+   "voice": "leo"
+  },
+  {
+   "id": "R1",
+   "text": "Now it's just me and my mom. We board the windows. We lock three locks. And we never, ever make a sound.",
+   "start": 25.724,
+   "end": 32.671,
+   "voice": "leo"
+  },
+  {
+   "id": "S1",
+   "text": "Because they hunt by sound. Every night, I hear them moaning in the fog.",
+   "start": 33.171,
+   "end": 36.875,
+   "voice": "leo"
+  },
+  {
+   "id": "S2",
+   "text": "But tonight, something knocked on our door.",
+   "start": 37.475,
+   "end": 39.573,
+   "voice": "leo"
+  },
+  {
+   "id": "S3",
+   "text": "Zombies don't knock.",
+   "start": 40.423,
+   "end": 41.583,
+   "voice": "leo"
+  },
+  {
+   "id": "V1",
+   "text": "Then a voice. Please. Let me in. They're right behind me.",
+   "start": 42.933,
+   "end": 46.687,
+   "voice": "leo"
+  },
+  {
+   "id": "P1",
+   "text": "I looked through the peephole. It was a girl, about my age.",
+   "start": 47.187,
+   "end": 50.331,
+   "voice": "leo"
+  },
+  {
+   "id": "P2",
+   "text": "Red jacket, torn at the sleeve. A heavy backpack. And a bandage on her arm. Fresh. Wrapped tight.",
+   "start": 50.681,
+   "end": 58.128,
+   "voice": "leo"
+  },
+  {
+   "id": "P3",
+   "text": "Behind her, in the fog, I could see them. Coming closer.",
+   "start": 58.578,
+   "end": 63.385,
+   "voice": "leo"
+  },
+  {
+   "id": "M1",
+   "text": "My mom whispered, if she's bitten, she turns. And then we're done.",
+   "start": 63.835,
+   "end": 67.944,
+   "voice": "leo"
+  },
+  {
+   "id": "Q1",
+   "text": "She's banging on the door. I have ten seconds.",
+   "start": 68.494,
+   "end": 71.149,
+   "voice": "leo"
+  },
+  {
+   "id": "Q2",
+   "text": "Do I open the door? Or do I leave her out there?",
+   "start": 71.499,
+   "end": 74.38,
+   "voice": "leo"
+  },
+  {
+   "id": "Q3",
+   "text": "Comment below what I should do. The most liked comment is what I do next.",
+   "start": 74.83,
+   "end": 78.599,
+   "voice": "leo"
+  },
+  {
+   "id": "Q4",
+   "text": "And a hundred likes, for part two.",
+   "start": 78.899,
+   "end": 80.883,
+   "voice": "leo"
+  }
+ ]
+}

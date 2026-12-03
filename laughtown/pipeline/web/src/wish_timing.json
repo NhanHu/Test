@@ -1,0 +1,173 @@
+{
+ "total": 86.41,
+ "lines": [
+  {
+   "id": "P1",
+   "text": "Pick one, two, or three. Whoever you pick gets one wish.",
+   "start": 1.85,
+   "end": 5.637,
+   "voice": "leo"
+  },
+  {
+   "id": "P2",
+   "text": "Choose fast.",
+   "start": 5.937,
+   "end": 6.801,
+   "voice": "leo"
+  },
+  {
+   "id": "P3",
+   "text": "Got it? Remember your number.",
+   "start": 12.201,
+   "end": 13.973,
+   "voice": "leo"
+  },
+  {
+   "id": "W1",
+   "text": "Yesterday, a wish machine landed in the middle of our town.",
+   "start": 14.423,
+   "end": 17.38,
+   "voice": "leo"
+  },
+  {
+   "id": "W2",
+   "text": "One coin. One wish. But there's a catch. It always grants your wish, just not the way you meant it.",
+   "start": 17.68,
+   "end": 23.323,
+   "voice": "leo"
+  },
+  {
+   "id": "N1",
+   "text": "Number one. Max.",
+   "start": 23.923,
+   "end": 25.376,
+   "voice": "leo"
+  },
+  {
+   "id": "M1",
+   "text": "He wished to be the strongest kid in the world.",
+   "start": 25.676,
+   "end": 27.623,
+   "voice": "leo"
+  },
+  {
+   "id": "M2",
+   "text": "And it worked. He lifted a car with one hand.",
+   "start": 27.923,
+   "end": 30.471,
+   "voice": "leo"
+  },
+  {
+   "id": "M3",
+   "text": "Then he tried to eat his ice cream. Crushed. He tried to open a door. Gone. He tried to high five his best friend.",
+   "start": 30.821,
+   "end": 38.023,
+   "voice": "leo"
+  },
+  {
+   "id": "M4",
+   "text": "His best friend is still in the bushes.",
+   "start": 38.473,
+   "end": 40.361,
+   "voice": "leo"
+  },
+  {
+   "id": "N2",
+   "text": "Number two. Zoe.",
+   "start": 40.961,
+   "end": 42.496,
+   "voice": "leo"
+  },
+  {
+   "id": "Z1",
+   "text": "She wished she could fly.",
+   "start": 42.796,
+   "end": 43.899,
+   "voice": "leo"
+  },
+  {
+   "id": "Z2",
+   "text": "And she flew. Over the houses, over the trees, over everything.",
+   "start": 44.199,
+   "end": 48.909,
+   "voice": "leo"
+  },
+  {
+   "id": "Z3",
+   "text": "But the machine never said anything about landing.",
+   "start": 49.259,
+   "end": 51.62,
+   "voice": "leo"
+  },
+  {
+   "id": "Z4",
+   "text": "Now her mom walks her to school on a string. Like a balloon.",
+   "start": 52.02,
+   "end": 55.129,
+   "voice": "leo"
+  },
+  {
+   "id": "N3",
+   "text": "Number three. Leo.",
+   "start": 55.729,
+   "end": 57.268,
+   "voice": "leo"
+  },
+  {
+   "id": "L1",
+   "text": "Leo looked at Max. He looked at Zoe. Then he put in his coin.",
+   "start": 57.568,
+   "end": 61.422,
+   "voice": "leo"
+  },
+  {
+   "id": "L2",
+   "text": "I wish everyone's wish worked the way they meant it.",
+   "start": 61.772,
+   "end": 64.208,
+   "voice": "leo"
+  },
+  {
+   "id": "L3",
+   "text": "The machine went quiet. Then the screen said something it had never said before.",
+   "start": 64.658,
+   "end": 68.648,
+   "voice": "leo"
+  },
+  {
+   "id": "L4",
+   "text": "Nobody has ever wished for someone else.",
+   "start": 69.048,
+   "end": 71.052,
+   "voice": "leo"
+  },
+  {
+   "id": "L5",
+   "text": "Max got his hands back. Zoe finally landed. And Leo's coin rolled right back out.",
+   "start": 71.452,
+   "end": 76.747,
+   "voice": "leo"
+  },
+  {
+   "id": "L6",
+   "text": "He still has his wish.",
+   "start": 77.197,
+   "end": 78.359,
+   "voice": "leo"
+  },
+  {
+   "id": "L7",
+   "text": "He's saving it.",
+   "start": 78.709,
+   "end": 79.606,
+   "voice": "leo"
+  },
+  {
+   "id": "F1",
+   "text": "So, who did you pick? And what would you wish for?",
+   "start": 80.156,
+   "end": 82.808,
+   "voice": "leo"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+H1|0.35|In this town, in 1995, a man discovered the secret to becoming invisible.
+H2|0.15|Lemon juice.
+A1|0.25|His friend told him lemon juice is invisible ink. So if you rub it on your face, cameras can't see you.
+A2|0.15|It burned his eyes. He could barely see. But he tested it anyway.
+A3|0.15|He took a Polaroid of himself. And he wasn't in the picture.
+B1|0.25|It worked. So he walked into two banks with no mask, and robbed them both.
+B2|0.15|He even smiled at the security cameras.
+C1|0.3|Months later, the footage was on the news. Police arrested him in under an hour.
+C2|0.2|When they showed him the tape, he said.
+C3|0.15|But I wore the juice.
+E1|0.45|This really happened. It even inspired a famous psychology study. Comment the dumbest thing you ever believed.

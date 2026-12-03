@@ -1,0 +1,83 @@
+{
+ "total": 42.64,
+ "cd0": 0,
+ "lines": [
+  {
+   "id": "H1",
+   "text": "In this town, in 1995, a man discovered the secret to becoming invisible.",
+   "start": 0.7,
+   "end": 5.386,
+   "voice": "leo"
+  },
+  {
+   "id": "H2",
+   "text": "Lemon juice.",
+   "start": 5.536,
+   "end": 6.405,
+   "voice": "leo"
+  },
+  {
+   "id": "A1",
+   "text": "His friend told him lemon juice is invisible ink. So if you rub it on your face, cameras can't see you.",
+   "start": 6.655,
+   "end": 12.151,
+   "voice": "leo"
+  },
+  {
+   "id": "A2",
+   "text": "It burned his eyes. He could barely see. But he tested it anyway.",
+   "start": 12.301,
+   "end": 15.797,
+   "voice": "leo"
+  },
+  {
+   "id": "A3",
+   "text": "He took a Polaroid of himself. And he wasn't in the picture.",
+   "start": 15.947,
+   "end": 18.888,
+   "voice": "leo"
+  },
+  {
+   "id": "B1",
+   "text": "It worked. So he walked into two banks with no mask, and robbed them both.",
+   "start": 19.138,
+   "end": 23.699,
+   "voice": "leo"
+  },
+  {
+   "id": "B2",
+   "text": "He even smiled at the security cameras.",
+   "start": 23.849,
+   "end": 25.901,
+   "voice": "leo"
+  },
+  {
+   "id": "C1",
+   "text": "Months later, the footage was on the news. Police arrested him in under an hour.",
+   "start": 26.201,
+   "end": 30.216,
+   "voice": "leo"
+  },
+  {
+   "id": "C2",
+   "text": "When they showed him the tape, he said.",
+   "start": 30.416,
+   "end": 32.161,
+   "voice": "leo"
+  },
+  {
+   "id": "C3",
+   "text": "But I wore the juice.",
+   "start": 32.311,
+   "end": 33.436,
+   "voice": "leo"
+  },
+  {
+   "id": "E1",
+   "text": "This really happened. It even inspired a famous psychology study. Comment the dumbest thing you ever believed.",
+   "start": 33.886,
+   "end": 40.039,
+   "voice": "leo"
+  }
+ ]
+}

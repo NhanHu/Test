@@ -1,0 +1,166 @@
+{
+ "total": 90.4,
+ "lines": [
+  {
+   "id": "H1",
+   "text": "In this town, there's one rule. When the sun goes down, you lock the door.",
+   "start": 1.35,
+   "end": 5.407,
+   "voice": "leo"
+  },
+  {
+   "id": "H2",
+   "text": "Because that's when they come out.",
+   "start": 5.707,
+   "end": 7.229,
+   "voice": "leo"
+  },
+  {
+   "id": "R1",
+   "text": "Every night, my mom checks the locks three times. My dad boards up the windows. And we sit in the dark, and we listen.",
+   "start": 7.679,
+   "end": 15.366,
+   "voice": "leo"
+  },
+  {
+   "id": "S1",
+   "text": "Last night, I heard footsteps. Slow ones. Getting closer.",
+   "start": 15.916,
+   "end": 20.549,
+   "voice": "leo"
+  },
+  {
+   "id": "S2",
+   "text": "Then a knock.",
+   "start": 21.249,
+   "end": 22.054,
+   "voice": "leo"
+  },
+  {
+   "id": "S3",
+   "text": "Three knocks.",
+   "start": 22.654,
+   "end": 23.45,
+   "voice": "leo"
+  },
+  {
+   "id": "M1",
+   "text": "My mom whispered, don't you dare open that door.",
+   "start": 23.9,
+   "end": 26.533,
+   "voice": "leo"
+  },
+  {
+   "id": "V1",
+   "text": "Then a voice. Help me, please. I'm lost.",
+   "start": 27.083,
+   "end": 30.247,
+   "voice": "leo"
+  },
+  {
+   "id": "V2",
+   "text": "It sounded like a kid. Like me.",
+   "start": 30.597,
+   "end": 32.618,
+   "voice": "leo"
+  },
+  {
+   "id": "P1",
+   "text": "I looked through the peephole. And I saw the scariest thing I've ever seen.",
+   "start": 33.068,
+   "end": 36.442,
+   "voice": "leo"
+  },
+  {
+   "id": "P2",
+   "text": "Pink skin. And those eyes. White, with tiny black dots in the middle, staring right at me.",
+   "start": 36.842,
+   "end": 43.768,
+   "voice": "leo"
+  },
+  {
+   "id": "D1",
+   "text": "My dad grabbed a bat. My mom grabbed me.",
+   "start": 44.218,
+   "end": 46.658,
+   "voice": "leo"
+  },
+  {
+   "id": "D2",
+   "text": "And the thing outside started crying.",
+   "start": 47.008,
+   "end": 48.689,
+   "voice": "leo"
+  },
+  {
+   "id": "O1",
+   "text": "That's when I did the dumbest thing I've ever done. I opened the door.",
+   "start": 49.189,
+   "end": 52.419,
+   "voice": "leo"
+  },
+  {
+   "id": "O2",
+   "text": "It screamed. I screamed. My whole family screamed.",
+   "start": 52.819,
+   "end": 56.438,
+   "voice": "leo"
+  },
+  {
+   "id": "T1",
+   "text": "Because standing there was a real, live, human kid.",
+   "start": 56.988,
+   "end": 59.967,
+   "voice": "leo"
+  },
+  {
+   "id": "T2",
+   "text": "And we're zombies.",
+   "start": 60.667,
+   "end": 61.664,
+   "voice": "leo"
+  },
+  {
+   "id": "W1",
+   "text": "He got lost in the woods. He was scared of us. We were scared of him.",
+   "start": 62.214,
+   "end": 66.099,
+   "voice": "leo"
+  },
+  {
+   "id": "W2",
+   "text": "So we did what zombies do best. We walked him home. Very slowly.",
+   "start": 66.449,
+   "end": 70.432,
+   "voice": "leo"
+  },
+  {
+   "id": "W3",
+   "text": "His mom fainted.",
+   "start": 70.832,
+   "end": 71.867,
+   "voice": "leo"
+  },
+  {
+   "id": "F1",
+   "text": "Now he visits every Friday. And my mom still checks the locks three times every night.",
+   "start": 72.417,
+   "end": 77.188,
+   "voice": "leo"
+  },
+  {
+   "id": "F2",
+   "text": "Not to keep the monsters out. To keep the humans from finding out where we live.",
+   "start": 77.588,
+   "end": 81.76,
+   "voice": "leo"
+  },
+  {
+   "id": "F3",
+   "text": "So if you're ever lost in our town, knock three times. We probably won't bite.",
+   "start": 82.31,
+   "end": 86.8,
+   "voice": "leo"
+  }
+ ]
+}

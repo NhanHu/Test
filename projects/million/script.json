@@ -1,0 +1,60 @@
+{
+ "lines": [
+  {
+   "id": "H1",
+   "g": 0.12,
+   "text": "Do you have change for a million dollar bill?",
+   "say": "Do you have change for a million dollar bill?",
+   "voice": "leo"
+  },
+  {
+   "id": "H2",
+   "g": 0.12,
+   "text": "In this town, a woman filled her cart with seventeen hundred dollars of stuff.",
+   "say": "In this town, a woman filled her cart with seventeen hundred dollars of stuff.",
+   "voice": "leo"
+  },
+  {
+   "id": "A1",
+   "g": 0.1,
+   "text": "Then she paid with one bill. One million dollars.",
+   "say": "Then she paid with one bill. One million dollars.",
+   "voice": "leo"
+  },
+  {
+   "id": "A2",
+   "g": 0.1,
+   "text": "Problem. There's no such thing as a million dollar bill.",
+   "say": "Problem. There's no such thing as a million dollar bill.",
+   "voice": "leo"
+  },
+  {
+   "id": "B1",
+   "g": 0.12,
+   "text": "So she tried gift cards. Total balance? Two dollars and thirty two cents.",
+   "say": "So she tried gift cards. Total balance? Two dollars and thirty two cents.",
+   "voice": "leo"
+  },
+  {
+   "id": "B2",
+   "g": 0.1,
+   "text": "Then she asked again if they could break the million.",
+   "say": "Then she asked again if they could break the million.",
+   "voice": "leo"
+  },
+  {
+   "id": "C1",
+   "g": 0.15,
+   "text": "Police found two more million dollar bills in her purse.",
+   "say": "Police found two more million dollar bills in her purse.",
+   "voice": "leo"
+  },
+  {
+   "id": "E1",
+   "g": 0.25,
+   "text": "This really happened. Comment what you'd buy with a million dollar bill.",
+   "say": "This really happened. Comment what you'd buy with a million dollar bill.",
+   "voice": "leo"
+  }
+ ]
+}

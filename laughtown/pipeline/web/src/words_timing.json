@@ -1,0 +1,257 @@
+{
+ "total": 141.42,
+ "lines": [
+  {
+   "id": "R1",
+   "text": "In this town, you only get ten thousand words. For your whole life.",
+   "start": 0.35,
+   "end": 4.08,
+   "voice": "leo"
+  },
+  {
+   "id": "R2",
+   "text": "Every word comes off the number over your head.",
+   "start": 4.23,
+   "end": 6.412,
+   "voice": "leo"
+  },
+  {
+   "id": "R3",
+   "text": "So weddings take two words. I do. Same.",
+   "start": 6.712,
+   "end": 9.695,
+   "voice": "leo"
+  },
+  {
+   "id": "R4",
+   "text": "Our radio DJ ran out of words years ago. He still does the morning show. With cards.",
+   "start": 9.945,
+   "end": 15.28,
+   "voice": "leo"
+  },
+  {
+   "id": "R5",
+   "text": "Grandpa Ray saved nine thousand words for retirement. Now he reads the whole menu out loud, just because he can.",
+   "start": 15.53,
+   "end": 21.913,
+   "voice": "leo"
+  },
+  {
+   "id": "R6",
+   "text": "Arguments get settled with staring contests.",
+   "start": 22.163,
+   "end": 24.45,
+   "voice": "leo"
+  },
+  {
+   "id": "R7",
+   "text": "And when a baby says its first word, the whole town throws a parade.",
+   "start": 24.65,
+   "end": 27.964,
+   "voice": "leo"
+  },
+  {
+   "id": "E1",
+   "text": "Me? I'm Leo. I didn't get a parade.",
+   "start": 28.414,
+   "end": 31.145,
+   "voice": "leo"
+  },
+  {
+   "id": "E2",
+   "text": "I talked so much as a baby that by my sixth birthday, I had twelve words left.",
+   "start": 31.295,
+   "end": 35.648,
+   "voice": "leo"
+  },
+  {
+   "id": "E3",
+   "text": "Mom has a video. Tiny me, describing a sandwich. For an hour.",
+   "start": 35.898,
+   "end": 40.032,
+   "voice": "leo"
+  },
+  {
+   "id": "P1",
+   "text": "So I learned to talk with my hands. I made up two hundred signs.",
+   "start": 40.432,
+   "end": 43.824,
+   "voice": "leo"
+  },
+  {
+   "id": "P2",
+   "text": "My little sister Mia learned every one.",
+   "start": 43.974,
+   "end": 45.803,
+   "voice": "leo"
+  },
+  {
+   "id": "P3",
+   "text": "This is our favorite. Two taps on the chest. It means I love you.",
+   "start": 46.003,
+   "end": 49.615,
+   "voice": "leo"
+  },
+  {
+   "id": "P4",
+   "text": "Dad never talks either. He has three words left.",
+   "start": 50.065,
+   "end": 52.659,
+   "voice": "leo"
+  },
+  {
+   "id": "P5",
+   "text": "He's been saving them my whole life. Nobody knows what for.",
+   "start": 52.809,
+   "end": 56.07,
+   "voice": "leo"
+  },
+  {
+   "id": "P6",
+   "text": "I used to think he just didn't have anything to say to me.",
+   "start": 56.27,
+   "end": 59.305,
+   "voice": "leo"
+  },
+  {
+   "id": "I1",
+   "text": "Then the poster went up. Speech Day.",
+   "start": 59.805,
+   "end": 61.873,
+   "voice": "leo"
+  },
+  {
+   "id": "I2",
+   "text": "Once a year, anyone can give a speech in the town square. The best speech wins four hundred words.",
+   "start": 62.023,
+   "end": 67.145,
+   "voice": "leo"
+  },
+  {
+   "id": "I3",
+   "text": "I signed up. Everyone laughed. Twelve words isn't a speech. It's a sentence.",
+   "start": 67.395,
+   "end": 72.053,
+   "voice": "leo"
+  },
+  {
+   "id": "X1",
+   "text": "Brad went first. Nine minutes about his boat. Three people fell asleep.",
+   "start": 72.353,
+   "end": 76.32,
+   "voice": "leo"
+  },
+  {
+   "id": "X2",
+   "text": "Then it was my turn. Two thousand people. My number said twelve.",
+   "start": 76.62,
+   "end": 80.189,
+   "voice": "leo"
+  },
+  {
+   "id": "X3",
+   "text": "I counted every single one.",
+   "start": 80.389,
+   "end": 81.827,
+   "voice": "leo"
+  },
+  {
+   "id": "C1",
+   "text": "Everyone here is scared to talk. So stop talking. Watch my hands.",
+   "start": 82.077,
+   "end": 93.051,
+   "voice": "leo"
+  },
+  {
+   "id": "C2",
+   "text": "Zero.",
+   "start": 93.751,
+   "end": 94.31,
+   "voice": "leo"
+  },
+  {
+   "id": "C3",
+   "text": "And then I signed. Everything. The sandwich video. The parade I never got.",
+   "start": 95.31,
+   "end": 99.813,
+   "voice": "leo"
+  },
+  {
+   "id": "C4",
+   "text": "Mia climbed on her chair and said it all out loud for me. She spent three hundred of her own words that day.",
+   "start": 100.213,
+   "end": 105.906,
+   "voice": "leo"
+  },
+  {
+   "id": "C5",
+   "text": "Then one hand went up in the crowd. Then ten. Then the whole square.",
+   "start": 106.156,
+   "end": 109.727,
+   "voice": "leo"
+  },
+  {
+   "id": "C6",
+   "text": "Two taps on the chest.",
+   "start": 109.977,
+   "end": 111.13,
+   "voice": "leo"
+  },
+  {
+   "id": "C7",
+   "text": "Then Dad stood up. Everybody went quiet. His number said three.",
+   "start": 111.43,
+   "end": 115.222,
+   "voice": "leo"
+  },
+  {
+   "id": "D0",
+   "text": "Proud of you.",
+   "start": 116.122,
+   "end": 117.221,
+   "voice": "dad"
+  },
+  {
+   "id": "B1",
+   "text": "That night, Mom told me where Dad's words went.",
+   "start": 119.821,
+   "end": 122.435,
+   "voice": "leo"
+  },
+  {
+   "id": "B2",
+   "text": "Every night until I was six, he read me bedtime stories.",
+   "start": 122.585,
+   "end": 125.565,
+   "voice": "leo"
+  },
+  {
+   "id": "B3",
+   "text": "Almost nine thousand words. All of them for me.",
+   "start": 125.715,
+   "end": 128.469,
+   "voice": "leo"
+  },
+  {
+   "id": "F1",
+   "text": "I won the four hundred words. You just heard them.",
+   "start": 129.069,
+   "end": 131.713,
+   "voice": "leo"
+  },
+  {
+   "id": "F2",
+   "text": "Every word of this story came out of my prize.",
+   "start": 131.913,
+   "end": 134.213,
+   "voice": "leo"
+  },
+  {
+   "id": "F3",
+   "text": "Dad spent his words on me. So I spent mine on you.",
+   "start": 134.463,
+   "end": 137.222,
+   "voice": "leo"
+  }
+ ]
+}

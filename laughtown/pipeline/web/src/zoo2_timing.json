@@ -1,0 +1,118 @@
+{
+ "total": 53.82,
+ "cd0": 0,
+ "lines": [
+  {
+   "id": "U1",
+   "text": "In this town, the zoo just got its first residents.",
+   "start": 0.85,
+   "end": 3.932,
+   "voice": "leo"
+  },
+  {
+   "id": "U2",
+   "text": "You asked. We built it.",
+   "start": 4.232,
+   "end": 5.825,
+   "voice": "leo"
+  },
+  {
+   "id": "N1",
+   "text": "Abriana wanted a red fox. Habitat number one is hers.",
+   "start": 6.275,
+   "end": 9.556,
+   "voice": "leo"
+  },
+  {
+   "id": "N2",
+   "text": "Jeniel got a dog.",
+   "start": 9.905,
+   "end": 10.989,
+   "voice": "leo"
+  },
+  {
+   "id": "N3",
+   "text": "Gab got a royal Egyptian cat.",
+   "start": 11.289,
+   "end": 12.927,
+   "voice": "leo"
+  },
+  {
+   "id": "N4",
+   "text": "Emilia got a golden Frenchie.",
+   "start": 13.227,
+   "end": 14.763,
+   "voice": "leo"
+  },
+  {
+   "id": "N5",
+   "text": "Red asked for a kitsune. All nine tails.",
+   "start": 15.113,
+   "end": 17.652,
+   "voice": "leo"
+  },
+  {
+   "id": "N6",
+   "text": "Scald wanted a Yutyrannus. A feathered T-rex.",
+   "start": 18.002,
+   "end": 20.718,
+   "voice": "leo"
+  },
+  {
+   "id": "N7",
+   "text": "Tom got a bear.",
+   "start": 21.018,
+   "end": 21.909,
+   "voice": "leo"
+  },
+  {
+   "id": "N8",
+   "text": "And Iris gets a surprise.",
+   "start": 22.209,
+   "end": 23.688,
+   "voice": "leo"
+  },
+  {
+   "id": "D1",
+   "text": "But the most liked comment wasn't even asking for anything.",
+   "start": 24.238,
+   "end": 27.656,
+   "voice": "leo"
+  },
+  {
+   "id": "D2",
+   "text": "Nobody's liking it, but it's still the most, no? Twenty one likes later.",
+   "start": 28.006,
+   "end": 32.697,
+   "voice": "leo"
+  },
+  {
+   "id": "D3",
+   "text": "Caleb, you were right. The golden dragon is yours.",
+   "start": 32.997,
+   "end": 36.572,
+   "voice": "leo"
+  },
+  {
+   "id": "M1",
+   "text": "And you just hit five hundred followers. So we filled the zoo with five hundred animals.",
+   "start": 37.072,
+   "end": 41.567,
+   "voice": "leo"
+  },
+  {
+   "id": "M2",
+   "text": "Every commenter got a cage with their name on it. Find yours.",
+   "start": 41.917,
+   "end": 45.275,
+   "voice": "leo"
+  },
+  {
+   "id": "E1",
+   "text": "Next stop, one thousand. Share this to unlock it. And comment the creature you want.",
+   "start": 45.725,
+   "end": 51.218,
+   "voice": "leo"
+  }
+ ]
+}

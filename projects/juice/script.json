@@ -1,0 +1,81 @@
+{
+ "lines": [
+  {
+   "id": "H1",
+   "g": 0.35,
+   "text": "In this town, in 1995, a man discovered the secret to becoming invisible.",
+   "say": "In this town, in nineteen ninety five, a man discovered the secret to becoming invisible.",
+   "voice": "leo"
+  },
+  {
+   "id": "H2",
+   "g": 0.15,
+   "text": "Lemon juice.",
+   "say": "Lemon juice.",
+   "voice": "leo"
+  },
+  {
+   "id": "A1",
+   "g": 0.25,
+   "text": "His friend told him lemon juice is invisible ink. So if you rub it on your face, cameras can't see you.",
+   "say": "His friend told him lemon juice is invisible ink. So if you rub it on your face, cameras can't see you.",
+   "voice": "leo"
+  },
+  {
+   "id": "A2",
+   "g": 0.15,
+   "text": "It burned his eyes. He could barely see. But he tested it anyway.",
+   "say": "It burned his eyes. He could barely see. But he tested it anyway.",
+   "voice": "leo"
+  },
+  {
+   "id": "A3",
+   "g": 0.15,
+   "text": "He took a Polaroid of himself. And he wasn't in the picture.",
+   "say": "He took a Polaroid of himself. And he wasn't in the picture.",
+   "voice": "leo"
+  },
+  {
+   "id": "B1",
+   "g": 0.25,
+   "text": "It worked. So he walked into two banks with no mask, and robbed them both.",
+   "say": "It worked. So he walked into two banks with no mask, and robbed them both.",
+   "voice": "leo"
+  },
+  {
+   "id": "B2",
+   "g": 0.15,
+   "text": "He even smiled at the security cameras.",
+   "say": "He even smiled at the security cameras.",
+   "voice": "leo"
+  },
+  {
+   "id": "C1",
+   "g": 0.3,
+   "text": "Months later, the footage was on the news. Police arrested him in under an hour.",
+   "say": "Months later, the footage was on the news. Police arrested him in under an hour.",
+   "voice": "leo"
+  },
+  {
+   "id": "C2",
+   "g": 0.2,
+   "text": "When they showed him the tape, he said.",
+   "say": "When they showed him the tape, he said.",
+   "voice": "leo"
+  },
+  {
+   "id": "C3",
+   "g": 0.15,
+   "text": "But I wore the juice.",
+   "say": "But I wore the juice.",
+   "voice": "leo"
+  },
+  {
+   "id": "E1",
+   "g": 0.45,
+   "text": "This really happened. It even inspired a famous psychology study. Comment the dumbest thing you ever believed.",
+   "say": "This really happened. It even inspired a famous psychology study. Comment the dumbest thing you ever believed.",
+   "voice": "leo"
+  }
+ ]
+}

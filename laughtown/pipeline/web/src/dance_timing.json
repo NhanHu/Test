@@ -1,0 +1,69 @@
+{
+ "total": 29.4,
+ "cd0": 0,
+ "lines": [
+  {
+   "id": "H1",
+   "text": "In this town, in 1518, a woman stepped outside and started dancing.",
+   "start": 0.7,
+   "end": 4.662,
+   "voice": "leo"
+  },
+  {
+   "id": "H2",
+   "text": "She didn't stop. For six days.",
+   "start": 4.812,
+   "end": 6.993,
+   "voice": "leo"
+  },
+  {
+   "id": "A1",
+   "text": "By the end of the week, thirty people had joined her.",
+   "start": 7.193,
+   "end": 9.547,
+   "voice": "leo"
+  },
+  {
+   "id": "A2",
+   "text": "Nobody knew why. And nobody could stop.",
+   "start": 9.697,
+   "end": 12.15,
+   "voice": "leo"
+  },
+  {
+   "id": "B1",
+   "text": "So the city leaders had a brilliant idea.",
+   "start": 12.4,
+   "end": 14.382,
+   "voice": "leo"
+  },
+  {
+   "id": "B2",
+   "text": "More music. They built a stage and hired a band.",
+   "start": 14.532,
+   "end": 17.194,
+   "voice": "leo"
+  },
+  {
+   "id": "B3",
+   "text": "It made it worse. Up to four hundred dancers.",
+   "start": 17.344,
+   "end": 19.718,
+   "voice": "leo"
+  },
+  {
+   "id": "C1",
+   "text": "It lasted two months. Historians still argue about why.",
+   "start": 19.968,
+   "end": 23.062,
+   "voice": "leo"
+  },
+  {
+   "id": "E1",
+   "text": "This really happened. Would you have joined? Comment below.",
+   "start": 23.412,
+   "end": 26.798,
+   "voice": "leo"
+  }
+ ]
+}

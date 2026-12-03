@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blocky Animation Bench</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: playful toy-workshop, but a working tool
+   IDEA: a game studio's animation test bench — the baseplate is the page
+   PICTURE: the live 3D character on a studded baseplate under open sky
+   COLOUR and TYPE: sky blue, baseplate green, coral accent from the shirt; Fredoka + Nunito
+   LAYOUT: modest title, big stage, one control dock under it, pipeline notes after */
+:root{color-scheme:light dark;
+ --bg:light-dark(#eaf5ff,#0f1a2b);--ink:light-dark(#122033,#e8f1ff);--mute:light-dark(#4b5d75,#9fb3cc);
+ --panel:light-dark(#ffffff,#18263b);--line:light-dark(#cfe0f2,#2a3c57);--accent:#e5533d;--accent-ink:#fff;
+ --sky1:light-dark(#8fd0ff,#1d3b66);--sky2:light-dark(#dff2ff,#4a6c94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,4vw,42px)}h2{font-size:22px;margin-bottom:10px}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header p{color:var(--mute);margin:6px 0 0;max-width:62ch}
+#stage{position:relative;height:clamp(380px,62vh,640px);border-radius:22px;overflow:hidden;margin-top:18px;
+ background:linear-gradient(180deg,var(--sky1),var(--sky2) 70%);box-shadow:0 2px 0 var(--line),0 18px 40px -20px rgba(18,32,51,.35)}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#status{position:absolute;left:14px;top:12px;background:rgba(18,32,51,.72);color:#fff;font:700 13px Nunito,sans-serif;padding:6px 12px;border-radius:999px;pointer-events:none}
+.dock{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px}
+.label{font:600 14px Fredoka,sans-serif;color:var(--mute);margin-bottom:10px}
+#clips{display:flex;flex-wrap:wrap;gap:8px}
+button{font:700 15px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);
+ background:var(--bg);color:var(--ink);cursor:pointer;text-transform:capitalize;display:inline-flex;align-items:center;gap:8px}
+button:hover{border-color:var(--accent)}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 3px 0 #b33a27}
+button:focus-visible,input:focus-visible{outline:3px solid #2f8cff;outline-offset:2px}
+kbd{font:700 12px Nunito,sans-serif;opacity:.65}
+.row{display:flex;align-items:center;gap:12px;margin:6px 0}
+.row label{width:76px;font-weight:700}
+.row input{flex:1;accent-color:var(--accent);height:44px}
+.row output{width:56px;text-align:right;font-variant-numeric:tabular-nums}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.steps p{margin:0;color:var(--mute)}
+pre{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px;margin:10px 0 0}
+code{overflow-wrap:anywhere}
+.hint{color:var(--mute);font-size:14px;margin-top:10px}
+@media(max-width:760px){.dock,.steps{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<header class="band" style="padding-bottom:0"><div class="wrap">
+  <h1>Blocky animation bench</h1>
+  <p>Character modeled in Blender 5.3, exported as glTF, and animated with Three.js keyframe clips. Drag to orbit, scroll to zoom.</p>
+  <div id="stage"><span id="status">Loading model…</span></div>
+  <div class="dock">
+    <div class="card"><div class="label">Animation clips</div><div id="clips"></div>
+      <div class="hint">Keys 1–6 switch clips · Space pauses</div></div>
+    <div class="card"><div class="label">Playback</div>
+      <div class="row"><label for="speed">Speed</label><input id="speed" type="range" min="0.1" max="2" step="0.05" value="1"><output id="speedOut">1.00×</output></div>
+      <div class="row"><label for="fade">Blend</label><input id="fade" type="range" min="0" max="1" step="0.05" value="0.3"><output id="fadeOut">0.30 s</output></div>
+      <div class="btns"><button id="pause" aria-pressed="false">Pause</button><button id="spin" aria-pressed="false">Turntable</button><button id="reset">Reset camera</button></div>
+    </div>
+  </div>
+</div></header>
+<section class="band"><div class="wrap">
+  <h2>How this was made</h2>
+  <div class="steps">
+    <div class="card"><div class="label">1 · Model in Blender</div><p>Each body part is a bevelled box whose origin sits on its joint: neck, shoulders, hips, waist.</p>
+      <pre><code>python3 blender/build_character.py</code></pre></div>
+    <div class="card"><div class="label">2 · Export glTF</div><p>Blender writes <code>character.glb</code> plus an editable <code>character.blend</code>. Node names become animation targets.</p>
+      <pre><code>Root › Torso › Head, Arms, Legs</code></pre></div>
+    <div class="card"><div class="label">3 · Animate in Three.js</div><p>Clips are keyed poses in degrees, played by an AnimationMixer with crossfades, then bundled into this one page.</p>
+      <pre><code>npm run build</code></pre></div>
+  </div>
+</div></section>
+<script>/*BUNDLE*/</script>
+</body>
+</html>

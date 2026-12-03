@@ -1,0 +1,201 @@
+{
+ "total": 107.36,
+ "lines": [
+  {
+   "id": "H1",
+   "text": "On your twelfth birthday, you get a power. Mine came with a warning.",
+   "start": 0.35,
+   "end": 4.272,
+   "voice": "leo"
+  },
+  {
+   "id": "H2",
+   "text": "Do not use it.",
+   "start": 4.572,
+   "end": 5.483,
+   "voice": "leo"
+  },
+  {
+   "id": "W1",
+   "text": "In our town, your power shows up as a glowing mark on your hand.",
+   "start": 5.933,
+   "end": 9.249,
+   "voice": "leo"
+  },
+  {
+   "id": "W2",
+   "text": "Maya got fire. Jace got lightning. The twins got a shield so strong, a truck bounced off it.",
+   "start": 9.499,
+   "end": 14.842,
+   "voice": "leo"
+  },
+  {
+   "id": "K1",
+   "text": "Then it was my turn. I'm Theo. My mark glowed red, and the judge read it out loud.",
+   "start": 15.292,
+   "end": 20.238,
+   "voice": "leo"
+  },
+  {
+   "id": "K2",
+   "text": "Copy any power you touch. Every copy costs one year of your life.",
+   "start": 20.588,
+   "end": 24.187,
+   "voice": "leo"
+  },
+  {
+   "id": "K3",
+   "text": "Nobody clapped. My mom started crying.",
+   "start": 24.637,
+   "end": 26.997,
+   "voice": "leo"
+  },
+  {
+   "id": "K4",
+   "text": "So I wore gloves. Every single day. No handshakes. No high fives. Kids called me Glove Boy.",
+   "start": 27.347,
+   "end": 33.483,
+   "voice": "leo"
+  },
+  {
+   "id": "V1",
+   "text": "Then the Collector came.",
+   "start": 34.083,
+   "end": 35.172,
+   "voice": "leo"
+  },
+  {
+   "id": "V2",
+   "text": "The sky turned red. He doesn't have a power. He takes them.",
+   "start": 35.472,
+   "end": 38.836,
+   "voice": "leo"
+  },
+  {
+   "id": "V3",
+   "text": "Maya's fire went out. Jace's lightning died. The twins' shield cracked like glass.",
+   "start": 39.186,
+   "end": 43.737,
+   "voice": "leo"
+  },
+  {
+   "id": "V4",
+   "text": "Every power in town, gone. Except one. Because nobody ever let me use mine.",
+   "start": 44.137,
+   "end": 49.035,
+   "voice": "leo"
+  },
+  {
+   "id": "D1",
+   "text": "I took off my gloves.",
+   "start": 49.635,
+   "end": 50.745,
+   "voice": "leo"
+  },
+  {
+   "id": "D2",
+   "text": "I touched Maya. Fire. Thirteen years old.",
+   "start": 51.095,
+   "end": 54.282,
+   "voice": "leo"
+  },
+  {
+   "id": "D3",
+   "text": "Jace. Lightning. Fourteen.",
+   "start": 54.582,
+   "end": 57.2,
+   "voice": "leo"
+  },
+  {
+   "id": "D4",
+   "text": "The twins. Shield. Fifteen.",
+   "start": 57.5,
+   "end": 60.16,
+   "voice": "leo"
+  },
+  {
+   "id": "D5",
+   "text": "I hit him with everything I had. He just laughed, and swallowed it.",
+   "start": 60.56,
+   "end": 64.004,
+   "voice": "leo"
+  },
+  {
+   "id": "D6",
+   "text": "That's when I figured it out. You can't beat a thief by throwing things at him.",
+   "start": 64.404,
+   "end": 68.191,
+   "voice": "leo"
+  },
+  {
+   "id": "D7",
+   "text": "So I grabbed his hand.",
+   "start": 68.791,
+   "end": 69.991,
+   "voice": "leo"
+  },
+  {
+   "id": "D8",
+   "text": "His power cost fifty years.",
+   "start": 70.491,
+   "end": 72.115,
+   "voice": "leo"
+  },
+  {
+   "id": "B1",
+   "text": "My hair went white. My back bent. And every power he ever stole came pouring out of him, back to where it belonged.",
+   "start": 72.715,
+   "end": 78.787,
+   "voice": "leo"
+  },
+  {
+   "id": "B2",
+   "text": "The Collector fell out of the sky. Just a normal guy.",
+   "start": 79.137,
+   "end": 81.942,
+   "voice": "leo"
+  },
+  {
+   "id": "T1",
+   "text": "Everyone cheered. I couldn't even stand up.",
+   "start": 82.542,
+   "end": 84.912,
+   "voice": "leo"
+  },
+  {
+   "id": "T2",
+   "text": "Then a little girl walked over. Lily. Six years old. Her power was so weird, nobody knew what it did.",
+   "start": 85.312,
+   "end": 91.172,
+   "voice": "leo"
+  },
+  {
+   "id": "T3",
+   "text": "She held my hand, and whispered, I can make things go back.",
+   "start": 91.622,
+   "end": 94.786,
+   "voice": "leo"
+  },
+  {
+   "id": "T4",
+   "text": "And the years fell off me. One by one.",
+   "start": 95.586,
+   "end": 98.17,
+   "voice": "leo"
+  },
+  {
+   "id": "F1",
+   "text": "Now nobody calls me Glove Boy.",
+   "start": 98.77,
+   "end": 100.512,
+   "voice": "leo"
+  },
+  {
+   "id": "F2",
+   "text": "And Lily gets the first high five. Every single day.",
+   "start": 100.862,
+   "end": 103.762,
+   "voice": "leo"
+  }
+ ]
+}

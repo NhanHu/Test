@@ -1,0 +1,76 @@
+{
+ "total": 36.16,
+ "cd0": 0,
+ "lines": [
+  {
+   "id": "I1",
+   "text": "In this town, the zoo has one thousand empty habitats.",
+   "start": 0.85,
+   "end": 4.304,
+   "voice": "leo"
+  },
+  {
+   "id": "I2",
+   "text": "Follow, and a creature gets adopted, and named after you.",
+   "start": 4.654,
+   "end": 7.817,
+   "voice": "leo"
+  },
+  {
+   "id": "I3",
+   "text": "Your name goes right on the sign.",
+   "start": 8.117,
+   "end": 9.618,
+   "voice": "leo"
+  },
+  {
+   "id": "C1",
+   "text": "And the most liked comment gets the legendary golden dragon.",
+   "start": 10.068,
+   "end": 13.548,
+   "voice": "leo"
+  },
+  {
+   "id": "C2",
+   "text": "Its own sky island. Forever.",
+   "start": 13.848,
+   "end": 16.012,
+   "voice": "leo"
+  },
+  {
+   "id": "M1",
+   "text": "The next ten followers get a golden creature.",
+   "start": 16.462,
+   "end": 18.794,
+   "voice": "leo"
+  },
+  {
+   "id": "M2",
+   "text": "A hundred followers unlocks a giant aquarium.",
+   "start": 19.144,
+   "end": 21.775,
+   "voice": "leo"
+  },
+  {
+   "id": "M3",
+   "text": "Five hundred unlocks the dino zone.",
+   "start": 22.125,
+   "end": 23.971,
+   "voice": "leo"
+  },
+  {
+   "id": "M4",
+   "text": "And at a thousand followers, we open this cage. Nobody knows what's inside.",
+   "start": 24.371,
+   "end": 28.93,
+   "voice": "leo"
+  },
+  {
+   "id": "E1",
+   "text": "Habitat number one is still empty. Follow, and it's yours.",
+   "start": 29.43,
+   "end": 33.557,
+   "voice": "leo"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "total": 115.36,
+ "lines": [
+  {
+   "id": "R1",
+   "text": "In this town, every house glows with how much the people inside love each other.",
+   "start": 0.35,
+   "end": 4.754,
+   "voice": "leo"
+  },
+  {
+   "id": "R2",
+   "text": "The more love, the brighter the windows.",
+   "start": 4.954,
+   "end": 6.888,
+   "voice": "leo"
+  },
+  {
+   "id": "G1",
+   "text": "The Parkers just got married. Their house is so bright, the neighbors sleep in sunglasses.",
+   "start": 7.238,
+   "end": 11.683,
+   "voice": "leo"
+  },
+  {
+   "id": "G2",
+   "text": "When the Jacksons argue, their porch light flickers. Everybody knows. Nobody says anything.",
+   "start": 11.983,
+   "end": 17.162,
+   "voice": "leo"
+  },
+  {
+   "id": "G3",
+   "text": "Grandma Rose lives alone. Her house is still the third brightest on the street. She talks to Grandpa's picture every night.",
+   "start": 17.462,
+   "end": 23.86,
+   "voice": "leo"
+  },
+  {
+   "id": "G4",
+   "text": "And on Valentine's Day, airplanes have to fly around us.",
+   "start": 24.16,
+   "end": 27.072,
+   "voice": "leo"
+  },
+  {
+   "id": "E1",
+   "text": "Me? I'm Nico. And my house is the only dark one.",
+   "start": 27.572,
+   "end": 31.128,
+   "voice": "leo"
+  },
+  {
+   "id": "E2",
+   "text": "Kids at school call it the dead house.",
+   "start": 31.328,
+   "end": 33.052,
+   "voice": "leo"
+  },
+  {
+   "id": "E3",
+   "text": "Mom works nights. Dad works mornings. They only see each other in the hallway. I figured that was why.",
+   "start": 33.352,
+   "end": 39.102,
+   "voice": "leo"
+  },
+  {
+   "id": "P1",
+   "text": "The only light in our house is my nightlight. I've been scared of the dark since I was four.",
+   "start": 39.552,
+   "end": 44.084,
+   "voice": "leo"
+  },
+  {
+   "id": "P2",
+   "text": "It's the brightest nightlight in the world. Like a tiny sun. Mom says it's a really good bulb.",
+   "start": 44.284,
+   "end": 49.074,
+   "voice": "leo"
+  },
+  {
+   "id": "I1",
+   "text": "Then the letter came. If a house stays dark for a whole year, the town takes it, and gives it to a family who'll make it glow.",
+   "start": 49.574,
+   "end": 55.877,
+   "voice": "leo"
+  },
+  {
+   "id": "I2",
+   "text": "We had one week.",
+   "start": 56.177,
+   "end": 57.113,
+   "voice": "leo"
+  },
+  {
+   "id": "X1",
+   "text": "I tried everything. I made Mom and Dad hold hands. Nothing.",
+   "start": 57.513,
+   "end": 61.269,
+   "voice": "leo"
+  },
+  {
+   "id": "X2",
+   "text": "I signed them up for a cooking class. They burned the pasta. Still nothing.",
+   "start": 61.569,
+   "end": 65.525,
+   "voice": "leo"
+  },
+  {
+   "id": "X3",
+   "text": "On the last night, the inspector came with his clipboard. Our windows were black. He started writing.",
+   "start": 65.875,
+   "end": 71.087,
+   "voice": "leo"
+  },
+  {
+   "id": "C1",
+   "text": "Then I heard Mom whisper to Dad in the hallway. Should we tell him?",
+   "start": 71.537,
+   "end": 74.875,
+   "voice": "leo"
+  },
+  {
+   "id": "C2",
+   "text": "Dad said, he's still scared.",
+   "start": 75.125,
+   "end": 76.742,
+   "voice": "leo"
+  },
+  {
+   "id": "C3",
+   "text": "So I went to my room. I looked at my nightlight. And for the first time in seven years, I turned it off.",
+   "start": 77.242,
+   "end": 83.223,
+   "voice": "leo"
+  },
+  {
+   "id": "C4",
+   "text": "It went dark. Really dark.",
+   "start": 84.123,
+   "end": 86.155,
+   "voice": "leo"
+  },
+  {
+   "id": "C5",
+   "text": "And then every window in our house exploded with light.",
+   "start": 87.155,
+   "end": 89.889,
+   "voice": "leo"
+  },
+  {
+   "id": "C6",
+   "text": "The inspector dropped his clipboard. The whole street came outside. And an airplane flew around us.",
+   "start": 91.589,
+   "end": 96.791,
+   "voice": "leo"
+  },
+  {
+   "id": "T1",
+   "text": "Since I was four, Mom and Dad had been putting all of it, every bit of their glow, into one tiny bulb. So I'd never be scared.",
+   "start": 97.591,
+   "end": 104.103,
+   "voice": "leo"
+  },
+  {
+   "id": "T2",
+   "text": "Our house was never dark. It was all just in my room.",
+   "start": 104.403,
+   "end": 107.269,
+   "voice": "leo"
+  },
+  {
+   "id": "F1",
+   "text": "Now I sleep with the lights off.",
+   "start": 108.169,
+   "end": 109.624,
+   "voice": "leo"
+  },
+  {
+   "id": "F2",
+   "text": "Mom says it was a really good bulb.",
+   "start": 109.874,
+   "end": 111.76,
+   "voice": "leo"
+  }
+ ]
+}

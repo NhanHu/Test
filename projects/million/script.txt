@@ -1,0 +1,8 @@
+H1|0.12|Do you have change for a million dollar bill?
+H2|0.12|In this town, a woman filled her cart with seventeen hundred dollars of stuff.
+A1|0.1|Then she paid with one bill. One million dollars.
+A2|0.1|Problem. There's no such thing as a million dollar bill.
+B1|0.12|So she tried gift cards. Total balance? Two dollars and thirty two cents.
+B2|0.1|Then she asked again if they could break the million.
+C1|0.15|Police found two more million dollar bills in her purse.
+E1|0.25|This really happened. Comment what you'd buy with a million dollar bill.
